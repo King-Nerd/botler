@@ -1,0 +1,10 @@
+[project]
+name = "botler"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "pycord[speed,voice]>=0.1.1",
+    "python-dotenv>=1.1.1",
+]
